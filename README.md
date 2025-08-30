@@ -6,7 +6,7 @@
 <p align="center">
 I am a passionate <b>Software Engineer</b> and recent <b>Computer Engineering graduate</b>, currently enrolled in the <b>ALX Frontend & Backend Pro-Dev Programs</b>.  
 I focus on building <b>scalable solutions</b> that solve <b>real-world problems</b>, and my career mission is to secure a <b>high-paying tech role within the next 6 months</b>.  
-I am dedicated to <b>learning, building, and growing publicly</b> while contributing to impactful projects across industries like <b>FinTech, EdTech, AgroTech, and e-Services</b>.
+I am dedicated to <b>learning, building, and growing publicly</b> while contributing to impactful projects across industries like <b>FinTech, EdTech, AgroTech, e-commerce and e-Services</b>.
 </p>
 
 ---
